@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <div class="brand">✚ MedControl</div>
+
+            <div class="user-card">
+                <img src="imagenes/dradanna.jpg" alt="Avatar">
+                <div>
+                    <p class="role">DOCTOR</p>
+                    <p class="name">Dra. Danna Ramírez</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html">Panel de inicio
+                </a>
+                <a href="pacientes.html"class="active">Pacientes</a>
+                <a href="doctores.html">Doctores</a>
+                <a href="citas.html">Citas</a>
+                <a href="admisiones.html">Admisiones</a>
+                </nav>
+        </aside>
+
+        <main class="content-area">
+            <header class="main-header">
+                <img src="imagenes/dradanna.jpg" alt="Decoración" class="imagen-flotante">
+                <div class="header-icons">
+                    <div class="user-menu-container">
+                        <button class="btn-user-menu">Dra. Danna Ramírez ▾</button>
+                        <div class="dropdown-menu">
+                            <a href="#" class="dropdown-item">Mi Perfil</a>
+                            <a href="#" class="dropdown-item">Configuración</a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item logout">Cerrar Sesión</a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <section class="view-header">
+                <div>
+                    <h1>Paciente - Estefani Castillo</h1>
+                    <small>13 Abril 2026</small>
+                    <h2>Historial clínico</h2>
+                </div>
+            </section>
+            <div class="details-layout">
+                
+                <div class="info-column">
+                    <section class="data-box">
+                        <h3>Información de la Cita y Quirófano</h3>
+                        <ul>
+                            <li><strong>Acceso a hora:</strong> 12:37 PM</li>
+                            <li><strong>Fecha:</strong> 10 abril 2026</li>
+                            <li><strong>Lugar:</strong> Bloque Quirúrgico Central</li>
+                            <li><strong>Paciente:</strong> Estefani Castillo</li>
+                            <li><strong>Edad:</strong> 20 años</li>
+                            <li><strong>Ubicación:</strong> Quirófano 1, Piso 3</li>
+                        </ul>
+                    </section>
+
+                    <section class="data-box">
+                        <h3>Equipo Médico Asignado</h3>
+                        <p><strong>Cirujano Jefe:</strong> Dra. Emiliano Benitez</p>
+                        <p><strong>Anestesista:</strong> Dra. Ximena Acuña</p>
+                        <ul class="team-list">
+                            <li>Dr. Rubén Alvarado (Ayudante Quirúrgico)</li>
+                            <li>Enf.  (Instrumentista)</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <div class="clinical-column">
+                    <section class="data-box highlight">
+                        <h3>Resumen Clínico del Paciente</h3>
+                        <p><strong>Nombre:</strong> Estefani Castillo</p>
+                        <div class="medical-history">
+                            <h4>Historial médico:</h4>
+                            <p>Historial médico completo, Sin antecedentes quirúrgicos previos. No fuma, consumo social de alcohol</p>
+                        </div>
+                        <p class="alert"><strong>Alergias:</strong> Látex y Sulfa</p>
+                        <p class="alert"><strong>Condiciones especiales:</strong> Gastritis crónica bajo tratamiento ocasional con omeprazol.</p>
+                    </section>
+                </div>
+
+                <aside class="sidebar-right">
+                    <div class="mini-calendar">
+                        </div>
+                    <section class="data-box small">
+                        <h3>Historial y Equipo Adicional</h3>
+                        <p>Ninguna información adicional disponible.</p>
+                    </section>
+                </aside>
+
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

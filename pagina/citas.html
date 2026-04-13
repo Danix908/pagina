@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedControl - Detalle de Cita y Quirófano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+    
+        <aside class="sidebar">
+            <div class="brand">✚ MedControl</div>
+
+            <div class="user-card">
+                <img src="imagenes/dradanna.jpg" alt="Avatar">
+                <div>
+                    <p class="role">DOCTOR</p>
+                    <p class="name">Dra. Danna Ramírez</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html">Panel de inicio
+                </a>
+                <a href="pacientes.html">Pacientes</a>
+                <a href="doctores.html">Doctores</a>
+                <a href="citas.html"class="active">Citas</a>
+                <a href="admisiones.html">Admisiones</a>
+                </nav>
+        </aside>
+
+        <main class="content-area">
+            <header class="main-header">
+                <img src="imagenes/dradanna.jpg" alt="Decoración" class="imagen-flotante">
+                <div class="header-icons">
+                    <div class="user-menu-container">
+                        <button class="btn-user-menu">Dra. Danna Ramírez ▾</button>
+                        <div class="dropdown-menu">
+                            <a href="#" class="dropdown-item">Mi Perfil</a>
+                            <a href="#" class="dropdown-item">Configuración</a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item logout">Cerrar Sesión</a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="view-header">
+                <div>
+                    <h1>Citas - Dra. Danna Ramírez</h1>
+                    <small id="current-date">13 Abril 2026</small>
+                    <div class="action-buttons">
+                        <button class="btn-fill">+ Nueva Cita</button>
+                    </div>
+                </div>
+            </section>
+
+            <div class="appointments-section">
+                <h2>Mis Citas de Hoy</h2>
+                <table class="appointments-table">
+                    <thead>
+                        <tr>
+                            <th>Hora</th>
+                            <th>Paciente</th>
+                            <th>Motivo de Consulta</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="appointment-row active">
+                            <td class="time-cell">4:30 AM</td>
+                            <td>María Gonzales</td>
+                            <td>Intoxicación por medicamentos no recetados</td>
+                            <td><span class="status waiting">En Sala de Espera</span></td>
+                            <td><button class="btn-action start">Pasar Paciente</button></td>
+                        </tr>
+                        <tr class="appointment-row">
+                            <td class="time-cell">11:00</td>
+                            <td>Diego Loyo</td>
+                            <td>Seguimiento post-quirúrgico</td>
+                            <td><span class="status confirmed">Confirmado</span></td>
+                            <td><button class="btn-action check">Ver Detalle</button></td>
+                        </tr>
+                        <tr class="appointment-row">
+                            <td class="time-cell">11:45</td>
+                            <td>Maria González</td>
+                            <td>Lupus</td>
+                            <td><span class="status confirmed">Confirmado</span></td>
+                            <td><button class="btn-action check">Ver Detalle</button></td>
+                        </tr>
+                        <tr class="appointment-row">
+                            <td class="time-cell">14:00 PM</td>
+                            <td>Estefani Castillo</td>
+                            <td>Gastritis crónica</td>
+                            <td><span class="status pending">Pendiente</span></td>
+                            <td><button class="btn-action check">Ver Detalle</button></td>
+                        </tr>
+                        <tr class="appointment-row">
+                            <td class="time-cell">10:00 AM</td>
+                            <td>Carlos Ramírez</td>
+                            <td>En espera de ecografía abdominal</td>
+                            <td><span class="status confirmed">Confirmado</span></td>
+                            <td><button class="btn-action check">Ver Detalle</button></td>  
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedControl - Panel de inicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <div class="brand">✚ MedControl</div>
+
+            <div class="user-card">
+                <img src="imagenes/dradanna.jpg" alt="Avatar">
+                <div>
+                    <p class="role">DOCTOR</p>
+                    <p class="name">Dra. Danna Ramírez</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="active">Panel de inicio
+                </a>
+                <a href="pacientes.html">Pacientes</a>
+                <a href="doctores.html">Doctores</a>
+                <a href="citas.html">Citas</a>
+                <a href="admisiones.html">Admisiones</a>
+                </nav>
+        </aside>
+
+        <main class="content-area">
+            <header class="main-header">
+                <img src="imagenes/dradanna.jpg" alt="Decoración" class="imagen-flotante">
+                <div class="header-icons">
+                    <div class="user-menu-container">
+                        <button class="btn-user-menu">Dra. Danna Ramírez ▾</button>
+                        <div class="dropdown-menu">
+                            <a href="#" class="dropdown-item">Mi Perfil</a>
+                            <a href="#" class="dropdown-item">Configuración</a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item logout">Cerrar Sesión</a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="view-header">
+                <div>
+                    <h1>Panel de Inicio - Dra. Danna Ramírez</h1>
+                    <small>13 Abril 2026</small>
+                    
+                </div>
+                
+            </section>
+
+            <section class="kpi-grid">
+                <div class="kpi-card"><span>Total Pacientes</span> <strong>245</strong></div>
+                <div class="kpi-card"><span>Citas Hoy</span> <strong>18</strong></div>
+                <div class="kpi-card"><span>Camas Disponibles</span> <strong>12/120</strong></div>
+                <div class="kpi-card"><span>Quirófanos Activos</span> <strong>10/25</strong></div>
+            </section>
+
+            <div class="dashboard-content">
+                <div class="dashboard-left">
+                    <!-- Próximas Citas -->
+                    <section class="dashboard-widget">
+                        <h3>Próximas Citas</h3>
+                        <div class="upcoming-appointments">
+                            <div class="appointment-item">
+                                <div class="appointment-time">14:00 PM</div>
+                                <div class="appointment-details">
+                                    <h4>Estefani Castillo</h4>
+                                    <p>Gastritis crónica</p>
+                                    <span class="appointment-status waiting">En Sala de Espera</span>
+                                </div>
+                                <a href="infopaciente003.html" class="btn-small">Ver</a>
+                            </div>
+                            <div class="appointment-item">
+                                <div class="appointment-time">11:00</div>
+                                <div class="appointment-details">
+                                    <h4>Diego Loyo</h4>
+                                    <p>Seguimiento post-quirúrgico</p>
+                                    <span class="appointment-status confirmed">Confirmado</span>
+                                </div>
+                                <a href="infopaciente001.html" class="btn-small">Ver</a>
+                            </div>
+                            <div class="appointment-item">
+                                <div class="appointment-time">11:45</div>
+                                <div class="appointment-details">
+                                    <h4>Maria González</h4>
+                                    <p>Revisión de resultados de laboratorio</p>
+                                    <span class="appointment-status confirmed">Confirmado</span>
+                                </div>
+                                <a href="infopaciente002.html" class="btn-small">Ver</a>
+                            </div>
+                        </div>
+                        <a href="citas.html" class="view-all">Ver todas las citas →</a>
+                    </section>
+
+                    <!-- Alertas Médicas -->
+                    <section class="dashboard-widget alerts">
+                        <h3>Alertas Médicas</h3>
+                        <div class="alerts-list">
+                            <div class="alert-item critical">
+                                <div class="alert-icon">⚠️</div>
+                                <div class="alert-content">
+                                    <h4>Paciente Crítico</h4>
+                                    <p>Estefani Castillo requiere atención inmediata</p>
+                                    <small>Hace 15 min</small>
+                                </div>
+                            </div>
+                            <div class="alert-item warning">
+                                <div class="alert-icon">💊</div>
+                                <div class="alert-content">
+                                    <h4>Medicamento Pendiente</h4>
+                                    <p>Insulina para Diego Loyo - Habitación 301</p>
+                                    <small>Hace 30 min</small>
+                                </div>
+                            </div>
+                            <div class="alert-item info">
+                                <div class="alert-icon">📋</div>
+                                <div class="alert-content">
+                                    <h4>Resultados de Laboratorio</h4>
+                                    <p>Disponibles para Maria González</p>
+                                    <small>Hace 1 hora</small>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="dashboard-right">
+                    <!-- Calendario -->
+                    <section class="dashboard-widget calendar">
+                        <h3>Calendario - Abril 2026</h3>
+                        <div class="calendar-header">
+                            <button class="calendar-nav" id="prev-month">‹</button>
+                            <h4 id="current-month">Abril 2026</h4>
+                            <button class="calendar-nav" id="next-month">›</button>
+                        </div>
+                        <div class="calendar-grid">
+                            <div class="calendar-day-header">Lun</div>
+                            <div class="calendar-day-header">Mar</div>
+                            <div class="calendar-day-header">Mié</div>
+                            <div class="calendar-day-header">Jue</div>
+                            <div class="calendar-day-header">Vie</div>
+                            <div class="calendar-day-header">Sáb</div>
+                            <div class="calendar-day-header">Dom</div>
+
+                            <!-- Días del mes -->
+                            <div class="calendar-day empty"></div>
+                            <div class="calendar-day">1</div>
+                            <div class="calendar-day">2</div>
+                            <div class="calendar-day">3</div>
+                            <div class="calendar-day">4</div>
+                            <div class="calendar-day">5</div>
+                            <div class="calendar-day">6</div>
+                            <div class="calendar-day">7</div>
+                            <div class="calendar-day">8</div>
+                            <div class="calendar-day">9</div>
+                            <div class="calendar-day">10</div>
+                            <div class="calendar-day">11</div>
+                            <div class="calendar-day">12</div>
+                            <div class="calendar-day">13</div>
+                            <div class="calendar-day today">14</div>
+                            <div class="calendar-day">15</div>
+                            <div class="calendar-day">16</div>
+                            <div class="calendar-day">17</div>
+                            <div class="calendar-day">18</div>
+                            <div class="calendar-day">19</div>
+                            <div class="calendar-day">20</div>
+                            <div class="calendar-day">21</div>
+                            <div class="calendar-day">22</div>
+                            <div class="calendar-day">23</div>
+                            <div class="calendar-day">24</div>
+                            <div class="calendar-day">25</div>
+                            <div class="calendar-day">26</div>
+                            <div class="calendar-day">27</div>
+                            <div class="calendar-day">28</div>
+                            <div class="calendar-day">29</div>
+                            <div class="calendar-day">30</div>
+                        </div>
+                    </section>
+
+                    <!-- Accesos Rápidos -->
+                    <section class="dashboard-widget quick-actions">
+                        <h3>Accesos Rápidos</h3>
+                        <div class="quick-actions-grid">
+                            <button class="quick-action-btn emergency">
+                                <div class="action-icon">🚨</div>
+                                <span>Emergencia</span>
+                            </button>
+                            <button class="quick-action-btn admit">
+                                <div class="action-icon">🏥</div>
+                                <span>Admitir Paciente</span>
+                            </button>
+                            <button class="quick-action-btn critical">
+                                <div class="action-icon">⚠️</div>
+                                <span>Pacientes Críticos</span>
+                            </button>
+                            <button class="quick-action-btn call">
+                                <div class="action-icon">📞</div>
+                                <span>Llamar Doctor</span>
+                            </button>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

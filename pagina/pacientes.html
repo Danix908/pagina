@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedControl - Detalle de Cita y Quirófano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <div class="brand">✚ MedControl</div>
+
+            <div class="user-card">
+                <img src="imagenes/dradanna.jpg" alt="Avatar">
+                <div>
+                    <p class="role">DOCTOR</p>
+                    <p class="name">Dra. Danna Ramírez</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html">Panel de inicio
+                </a>
+                <a href="pacientes.html"class="active">Pacientes</a>
+                <a href="doctores.html">Doctores</a>
+                <a href="citas.html">Citas</a>
+                <a href="admisiones.html">Admisiones</a>
+                </nav>
+        </aside>
+
+        <main class="content-area">
+            <header class="main-header">
+                <input type="search" placeholder="Buscar pacientes">
+                <img src="imagenes/dradanna.jpg" alt="Decoración" class="imagen-flotante">
+                <div class="header-icons">
+                   <div class="user-menu-container">
+                        <button class="btn-user-menu">Dra. Danna Ramírez ▾</button>
+                        <div class="dropdown-menu">
+                            <a href="#" class="dropdown-item">Mi Perfil</a>
+                            <a href="#" class="dropdown-item">Configuración</a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item logout">Cerrar Sesión</a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <section class="view-header">
+                <div>
+                    <h1>Pacientes - Dra. Danna Ramírez</h1>
+                    <small>13 Abril 2026</small>
+                    <div class="action-buttons">
+                        <button class="btn-fill">+ Nuevo Paciente</button>
+                    </div>
+                    <table class="patients-table">
+                        <thead>
+                            <tr>
+                                <th>Identificador</th>
+                                <th>Nombre</th>
+                                <th>Edad</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>001</td>
+                                <td>Diego Loyo</td>
+                                <td>17</td>
+                                <td><button class="btn-info" onclick="window.location.href='infopaciente001.html'">Ver más información</button></td>
+                            </tr>
+                            <tr>
+                                <td>002</td>
+                                <td>Maria González</td>
+                                <td>28</td>
+                                <td><button class="btn-info" onclick="window.location.href='infopaciente002.html'">Ver más información</button></td>
+                            </tr>
+                            <tr>
+                                <td>003</td>
+                                <td>Estefani Castillo</td>
+                                <td>20</td>
+                                <td><button class="btn-info" onclick="window.location.href='infopaciente003.html'">Ver más información</button></td>
+                            </tr>
+                            <tr>
+                                <td>004</td>
+                                <td>Mario Sadrash</td>
+                                <td>31</td>
+                                <td><button class="btn-info" onclick="window.location.href='infopaciente004.html'">Ver más información</button></td>
+                            </tr>
+                            <tr>
+                                <td>005</td>
+                                <td>Carlos Ramírez</td>
+                                <td>36</td>
+                                <td><button class="btn-info" onclick="window.location.href='infopaciente005.html'">Ver más información</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

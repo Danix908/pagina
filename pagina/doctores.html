@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedControl - Detalle de Cita y Quirófano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <div class="brand">✚ MedControl</div>
+
+            <div class="user-card">
+                <img src="imagenes/dradanna.jpg" alt="Avatar">
+                <div>
+                    <p class="role">DOCTOR</p>
+                    <p class="name">Dra. Danna Ramírez</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html">Panel de inicio
+                </a>
+                <a href="pacientes.html">Pacientes</a>
+                <a href="doctores.html"class="active">Doctores</a>
+                <a href="citas.html">Citas</a>
+                <a href="admisiones.html">Admisiones</a>
+                </nav>
+        </aside>
+
+        <main class="content-area">
+            <header class="main-header">
+                <input type="search" placeholder="Buscar doctores">
+                <img src="imagenes/dradanna.jpg" alt="Decoración" class="imagen-flotante">
+                <div class="header-icons">
+                    <div class="user-menu-container">
+                        <button class="btn-user-menu">Dra. Danna Ramírez ▾</button>
+                        <div class="dropdown-menu">
+                            <a href="#" class="dropdown-item">Mi Perfil</a>
+                            <a href="#" class="dropdown-item">Configuración</a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item logout">Cerrar Sesión</a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="view-header">
+                <div>
+                    <h1>Doctores Activos</h1>
+                    <small>13 Abril 2026</small>
+                </div>
+            </section>
+
+            <section class="kpi-grid">
+                <div class="kpi-card"><span>Total Pacientes</span> <strong>245</strong></div>
+                <div class="kpi-card"><span>Citas Hoy</span> <strong>18</strong></div>
+                <div class="kpi-card"><span>Camas Disponibles</span> <strong>12/120</strong></div>
+            </section>
+
+            <div class="doctors-grid">
+                <!-- Doctor Card 1 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <img src="imagenes/dradanna.jpg" alt="Dra. Danna Ramírez" class="doctor-photo">
+                        <div class="availability-indicator available"></div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dra. Danna Ramírez</h3>
+                        <p class="specialty">Neurocirugía pediátrica</p>
+                        <div class="availability-text">
+                            <span class="status-dot available"></span>
+                            Disponible
+                        </div>
+                    </div>
+                    <div class="doctor-stats">
+                        <div class="stat">
+                            <span class="stat-value">5</span>
+                            <span class="stat-label">Pacientes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Ubicación</span>
+                            <span class="stat-value">Piso 2</span>
+                        </div>
+                    </div>
+                    <div class="contact-buttons">
+                        <button class="btn-contact chat" title="Chat interno">💬</button>
+                        <button class="btn-contact phone" title="Extensión">☎️</button>
+                        <button class="btn-contact email" title="Correo">✉️</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 2 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <img src="imagenes/drchavez.jpg" alt="Dr. Ángel Chávez" class="doctor-photo">
+                        <div class="availability-indicator busy"></div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Ángel Chávez</h3>
+                        <p class="specialty">Anestesiología</p>
+                        <div class="availability-text">
+                            <span class="status-dot busy"></span>
+                            En Consulta
+                        </div>
+                    </div>
+                    <div class="doctor-stats">
+                        <div class="stat">
+                            <span class="stat-value">8</span>
+                            <span class="stat-label">Pacientes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Ubicación</span>
+                            <span class="stat-value">Quirófano 2</span>
+                        </div>
+                    </div>
+                    <div class="contact-buttons">
+                        <button class="btn-contact chat" title="Chat interno">💬</button>
+                        <button class="btn-contact phone" title="Extensión">☎️</button>
+                        <button class="btn-contact email" title="Correo">✉️</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 3 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <img src="imagenes/dranabila.jpg" alt="Dra. Liliana Nabila" class="doctor-photo">
+                        <div class="availability-indicator available"></div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dra. Liliana Nabila</h3>
+                        <p class="specialty">Cardiología</p>
+                        <div class="availability-text">
+                            <span class="status-dot available"></span>
+                            Disponible
+                        </div>
+                    </div>
+                    <div class="doctor-stats">
+                        <div class="stat">
+                            <span class="stat-value">3</span>
+                            <span class="stat-label">Pacientes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Ubicación</span>
+                            <span class="stat-value">Consultorio 305</span>
+                        </div>
+                    </div>
+                    <div class="contact-buttons">
+                        <button class="btn-contact chat" title="Chat interno">💬</button>
+                        <button class="btn-contact phone" title="Extensión">☎️</button>
+                        <button class="btn-contact email" title="Correo">✉️</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 4 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <img src="imagenes/drcarlos.jpg" alt="Dr. Carlos Sánchez" class="doctor-photo">
+                        <div class="availability-indicator unavailable"></div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Carlos Sánchez</h3>
+                        <p class="specialty">Cardiología</p>
+                        <div class="availability-text">
+                            <span class="status-dot unavailable"></span>
+                            Fuera de Turno
+                        </div>
+                    </div>
+                    <div class="doctor-stats">
+                        <div class="stat">
+                            <span class="stat-value">6</span>
+                            <span class="stat-label">Pacientes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Ubicación</span>
+                            <span class="stat-value">Consultorio 310</span>
+                        </div>
+                    </div>
+                    <div class="contact-buttons">
+                        <button class="btn-contact chat" title="Chat interno">💬</button>
+                        <button class="btn-contact phone" title="Extensión">☎️</button>
+                        <button class="btn-contact email" title="Correo">✉️</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 5 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <img src="imagenes/dramaria.jpg" alt="Dra. María López" class="doctor-photo">
+                        <div class="availability-indicator available"></div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dra. María López</h3>
+                        <p class="specialty">Oncología</p>
+                        <div class="availability-text">
+                            <span class="status-dot available"></span>
+                            Disponible
+                        </div>
+                    </div>
+                    <div class="doctor-stats">
+                        <div class="stat">
+                            <span class="stat-value">4</span>
+                            <span class="stat-label">Pacientes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Ubicación</span>
+                            <span class="stat-value">Piso 3</span>
+                        </div>
+                    </div>
+                    <div class="contact-buttons">
+                        <button class="btn-contact chat" title="Chat interno">💬</button>
+                        <button class="btn-contact phone" title="Extensión">☎️</button>
+                        <button class="btn-contact email" title="Correo">✉️</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 6 -->
+                <div class="doctor-card">
+                    <div class="doctor-header">
+                        <img src="imagenes/drgarcia.jpg" alt="Dr. Roberto García" class="doctor-photo">
+                        <div class="availability-indicator busy"></div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Roberto García</h3>
+                        <p class="specialty">Neurología</p>
+                        <div class="availability-text">
+                            <span class="status-dot busy"></span>
+                            En Consulta
+                        </div>
+                    </div>
+                    <div class="doctor-stats">
+                        <div class="stat">
+                            <span class="stat-value">7</span>
+                            <span class="stat-label">Pacientes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Ubicación</span>
+                            <span class="stat-value">Consultorio 215</span>
+                        </div>
+                    </div>
+                    <div class="contact-buttons">
+                        <button class="btn-contact chat" title="Chat interno">💬</button>
+                        <button class="btn-contact phone" title="Extensión">☎️</button>
+                        <button class="btn-contact email" title="Correo">✉️</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
